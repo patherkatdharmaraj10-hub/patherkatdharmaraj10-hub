@@ -21,10 +21,10 @@
 
 I'm a **Business Intelligence & Data Analyst** based in Kathmandu, Nepal, with a background in Information Technology. I specialize in turning messy, raw datasets into clear, actionable dashboards and automated reporting systems. My work sits at the intersection of **data engineering**, **business analysis**, **data science**, and **BI development** — with hands-on experience in SQL, Python, Power BI, and ETL pipeline design.
 
-- 🔭 Currently building: AI-powered BI systems & loyalty analytics dashboards
+- 🔭 Currently building:  currently i am building PitchIQ-Football-Player-Analytics-Match-Prediction system
 - 🌱 Learning: Advanced data modeling, Apache Superset, MLOps
 - 💼 Open to: **Data Analyst · BI Analyst · Business Analyst · Data Scientist · Data Engineer · ML & AI Engineer** roles
-- ⚡ Fun fact: I'm a night-shift warrior — I do my best work after dark 🌙
+- ⚡ Fun fact:I don't just analyze data, I automate the reporting so it never needs doing twice" — shows initiative & business value
 
 ---
 
@@ -159,12 +159,12 @@ Always building something new at the intersection of data, business intelligence
 
 ```text
 📊 Business Intelligence & KPI Reporting     ████████████████████  Advanced
-🔧 ETL Pipeline Design & Automation          ███████████████░░░░░  Advanced
+🔧 ETL Pipeline Design & Automation          ███████████████░░░░░  proficient
 🗄️ SQL Optimization & Database Management    ████████████████████  Advanced
 🐍 Python Data Stack (pandas, NumPy)         ███████████████░░░░░  Advanced
 📈 Dashboard & Data Storytelling             ████████████████████  Advanced
-🤖 ML & AI Engineering (Scikit-learn)        ████████████░░░░░░░░  Advanced
-🔗 API Integration (FastAPI)                 ████████████░░░░░░░░  Advanced
+🤖 ML & AI Engineering (Scikit-learn)        ████████████░░░░░░░░  proficient
+🔗 API Integration (FastAPI)                 ████████████░░░░░░░░  competent
 📋 BRD/FRD Documentation & Stakeholder Mgmt  ███████████████░░░░░  Advanced
 ```
 
