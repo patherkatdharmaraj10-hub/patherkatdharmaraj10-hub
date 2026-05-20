@@ -1,12 +1,7 @@
 <div align="center">
 
-<!-- Animated Header Banner -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1a1a2e,100:16213e&height=200&section=header&text=Dharmaraj%20Patherkat&fontSize=52&fontColor=58a6ff&fontAlignY=38&desc=Data%20Analyst%20%7C%20BI%20Engineer%20%7C%20ML%20Enthusiast&descAlignY=58&descColor=8b949e&animation=fadeIn" />
-
-<!-- Typing Animation -->
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Turning+raw+data+into+real+decisions;Building+BI+dashboards+%26+ETL+pipelines;SQL+%7C+Python+%7C+Power+BI+%7C+PostgreSQL;Open+to+Data+%26+BI+opportunities+%F0%9F%9A%80" alt="Typing SVG" />
-</a>
+<!-- Header Banner (static, no animation) -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1a1a2e,100:16213e&height=200&section=header&text=Dharmaraj%20Patherkat&fontSize=52&fontColor=58a6ff&fontAlignY=38&desc=Data%20Analyst%20%7C%20BI%20Engineer%20%7C%20Data%20Scientist&descAlignY=58&descColor=8b949e" />
 
 <br/>
 
@@ -24,14 +19,12 @@
 
 > *"Data without insight is just noise. I build the bridge between the two."*
 
-I'm a **Business Intelligence & Data Analyst** based in Kathmandu, Nepal, currently in my final year of a **Bachelor of Information Technology (BIT)** at Himalayan WhiteHouse International College.
+I'm a **Business Intelligence & Data Analyst** based in Kathmandu, Nepal, with a background in Information Technology. I specialize in turning messy, raw datasets into clear, actionable dashboards and automated reporting systems. My work sits at the intersection of **data engineering**, **business analysis**, **data science**, and **BI development** — with hands-on experience in SQL, Python, Power BI, and ETL pipeline design.
 
-I specialize in turning messy, raw datasets into clear, actionable dashboards and automated reporting systems. My work sits at the intersection of **data engineering**, **business analysis**, and **BI development** — with hands-on experience in SQL, Python, Power BI, and ETL pipeline design.
-
-- 🔭 Currently building: AI-powered BI systems & loyalty analytics dashboards  
-- 🌱 Learning: Advanced data modeling, Apache Superset, MLOps  
-- 💼 Open to: Data Analyst / BI Analyst / Business Analyst roles  
-- ⚡ Fun fact: I'm a night-shift warrior — I do my best work after dark 🌙  
+- 🔭 Currently building: AI-powered BI systems & loyalty analytics dashboards
+- 🌱 Learning: Advanced data modeling, Apache Superset, MLOps
+- 💼 Open to: **Data Analyst · BI Analyst · Business Analyst · Data Scientist · Data Engineer · ML & AI Engineer** roles
+- ⚡ Fun fact: I'm a night-shift warrior — I do my best work after dark 🌙
 
 ---
 
@@ -72,6 +65,8 @@ I specialize in turning messy, raw datasets into clear, actionable dashboards an
 
 ## 🚀 Featured Projects
 
+> 📌 *Projects are also pinned on my GitHub profile for quick access.*
+
 <table>
 <tr>
 <td width="50%">
@@ -111,7 +106,7 @@ SQL-based academic performance tracking system with automated data processing an
 ### 📌 More Coming Soon...
 [![Profile](https://img.shields.io/badge/View%20All%20Repos-181717?style=for-the-badge&logo=github)](https://github.com/patherkatdharmaraj10-hub?tab=repositories)
 
-Always building something new at the intersection of data, business intelligence, and automation. Watch this space! 🔥
+Always building something new at the intersection of data, business intelligence, and machine learning. Watch this space! 🔥
 
 </td>
 </tr>
@@ -135,7 +130,7 @@ Always building something new at the intersection of data, business intelligence
 
 | 🎓 Degree | 🏫 Institution | 📅 Year |
 |-----------|---------------|---------|
-| Bachelor of Information Technology (BIT) | Himalayan WhiteHouse International College, Kathmandu | 2022 – 2026 (Final Year) |
+| Bachelor of Information Technology (BIT) | Himalayan WhiteHouse International College, Kathmandu | 2022 – 2026 |
 
 **📜 Certifications:**
 - 🏅 **Data Science with Python** — 40+ hours of hands-on training (Python, analysis, visualization, real-world datasets)
@@ -163,13 +158,13 @@ Always building something new at the intersection of data, business intelligence
 ## 🧠 Core Strengths
 
 ```text
-📊 Business Intelligence & KPI Reporting     ████████████████████  Expert
+📊 Business Intelligence & KPI Reporting     ████████████████████  Advanced
 🔧 ETL Pipeline Design & Automation          ███████████████░░░░░  Advanced
-🗄️ SQL Optimization & Database Management    ████████████████████  Expert
+🗄️ SQL Optimization & Database Management    ████████████████████  Advanced
 🐍 Python Data Stack (pandas, NumPy)         ███████████████░░░░░  Advanced
-📈 Dashboard & Data Storytelling             ████████████████████  Expert
-🤖 ML Fundamentals (Scikit-learn)            ████████████░░░░░░░░  Intermediate
-🔗 API Integration (FastAPI)                 ████████████░░░░░░░░  Intermediate
+📈 Dashboard & Data Storytelling             ████████████████████  Advanced
+🤖 ML & AI Engineering (Scikit-learn)        ████████████░░░░░░░░  Advanced
+🔗 API Integration (FastAPI)                 ████████████░░░░░░░░  Advanced
 📋 BRD/FRD Documentation & Stakeholder Mgmt  ███████████████░░░░░  Advanced
 ```
 
@@ -179,7 +174,7 @@ Always building something new at the intersection of data, business intelligence
 
 <div align="center">
 
-I'm actively looking for **Data Analyst / BI Analyst / Business Analyst** opportunities.  
+I'm actively looking for opportunities in **Data Analytics · BI Engineering · Data Science · Data Engineering · ML & AI**.  
 If you're building data-driven products or need someone who can turn numbers into decisions — **let's talk!**
 
 [![LinkedIn](https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dharmaraj-patherkat-322667296)
